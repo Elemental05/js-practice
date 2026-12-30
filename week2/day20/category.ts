@@ -2,8 +2,8 @@ export{};
 
 enum Category{
     Food = "food",
-    Tranwport = "transport",
+    Transport = "transport",
 }
 
-const category: Category = 250;
+const category: Category = Category.Food;
 console.log(category);
